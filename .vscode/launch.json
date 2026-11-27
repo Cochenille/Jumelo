@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Jumelo",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/Jumelo/bin/Debug/net10.0-windows/Jumelo.dll",
+      "cwd": "${workspaceFolder}/Jumelo",
+      "console": "internalConsole",
+      "stopAtEntry": false
+    }
+  ]
+}
