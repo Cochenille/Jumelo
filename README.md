@@ -10,7 +10,7 @@ et Moq.
 
 Chaque automne, **Geneviève Lavoie**, coordonnatrice des stages du département d'informatique, doit placer une
 soixantaine de finissants dans les stages de la session d'hiver. Les entreprises de la région lui envoient leurs offres
-par courriel : un poste, une voie (développement d'applications ou réseaux et sécurité), une moyenne minimale, parfois un
+par courriel : un poste, un profil (développement d'applications ou réseaux et sécurité), une moyenne minimale, parfois un
 permis de conduire ou l'anglais, et un nombre de places. Jusqu'ici, elle faisait tout dans un fichier Excel partagé, avec
 des couleurs pour savoir qui était placé où. Deux fois l'an dernier, un même étudiant a été promis à deux entreprises.
 
@@ -30,7 +30,7 @@ Règles convenues avec Geneviève :
 
 - un étudiant n'a qu'un seul stage à la fois ;
 - une offre accepte au plus son nombre de places ;
-- l'étudiant doit être de la voie demandée, avoir **au moins** la moyenne minimale, et avoir un permis de conduire ou
+- l'étudiant doit être du profil demandé, avoir **au moins** la moyenne minimale, et avoir un permis de conduire ou
   parler anglais si l'offre l'exige ;
 - un jumelage peut être annulé jusqu'au premier jour des stages (18 janvier 2027) ; il reste alors dans l'historique.
 
@@ -70,7 +70,7 @@ VS Code n'a pas de designer XAML : pour retoucher une vue visuellement, ouvrez l
 
 | Dossier | Contenu |
 |---|---|
-| `Jumelo/Model` | Entités (`Etudiant`, `Entreprise`, `Offre`, `Jumelage`), `Voie`, `ResultatOperation`, `IHorloge` |
+| `Jumelo/Model` | Entités (`Etudiant`, `Entreprise`, `Offre`, `Jumelage`), `Profil`, `ResultatOperation`, `IHorloge` |
 | `Jumelo/Model/Jumelages` | `ServiceJumelage`, `VerificateurCompatibilite`, `ReglesJumelage` |
 | `Jumelo/Model/Interfaces` et `Model/DAL` | Interfaces d'accès aux données et leurs implémentations EF Core |
 | `Jumelo/Data` | `JumeloDbContext`, `DonneesDeDepart`, `ConfigurationApplication` |

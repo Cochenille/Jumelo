@@ -16,8 +16,8 @@ namespace Jumelo.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            modelBuilder.Entity<Etudiant>().Property(etudiant => etudiant.Voie).HasConversion<string>();
-            modelBuilder.Entity<Offre>().Property(offre => offre.VoieRequise).HasConversion<string>();
+            modelBuilder.Entity<Etudiant>().Property(etudiant => etudiant.Profil).HasConversion<string>();
+            modelBuilder.Entity<Offre>().Property(offre => offre.ProfilRequis).HasConversion<string>();
 
             // JumelagesActifs est calculée à partir de Jumelages : EF ne doit pas y voir une deuxième relation.
             modelBuilder.Entity<Offre>().Ignore(offre => offre.JumelagesActifs);

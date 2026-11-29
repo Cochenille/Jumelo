@@ -8,7 +8,7 @@ namespace Jumelo.Model
 
         public string Nom { get; set; } = string.Empty;
 
-        public Voie Voie { get; set; }
+        public Profil Profil { get; set; }
 
         /// <summary>Moyenne cumulative du programme, en pourcentage entier.</summary>
         public int Moyenne { get; set; }
@@ -27,7 +27,7 @@ namespace Jumelo.Model
         {
             get
             {
-                var elements = new List<string> { LibellesVoie.Libelle(Voie), $"moyenne de {Moyenne} %" };
+                var elements = new List<string> { LibellesProfil.Libelle(Profil), $"moyenne de {Moyenne} %" };
                 if (PossedePermis)
                 {
                     elements.Add("permis de conduire");

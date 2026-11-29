@@ -16,13 +16,13 @@ namespace Jumelo.Tests.Model
         }
 
         [Fact]
-        public void TrouverIncompatibilites_AutreVoie_IndiqueLaVoieDemandee()
+        public void TrouverIncompatibilites_AutreProfil_IndiqueLeProfilDemande()
         {
-            Etudiant etudiant = FabriqueDonnees.Etudiant(voie: Voie.ReseauxEtSecurite);
+            Etudiant etudiant = FabriqueDonnees.Etudiant(profil: Profil.ReseauxEtSecurite);
 
             IReadOnlyList<string> incompatibilites = _verificateur.TrouverIncompatibilites(etudiant, FabriqueDonnees.Offre());
 
-            Assert.Equal(new[] { "Le stage est réservé à la voie Développement d'applications." }, incompatibilites);
+            Assert.Equal(new[] { "Le stage est réservé au profil Développement d'applications." }, incompatibilites);
         }
 
         [Fact]
@@ -72,7 +72,7 @@ namespace Jumelo.Tests.Model
         {
             Offre offre = FabriqueDonnees.Offre(moyenneMinimale: 85);
             offre.PermisRequis = true;
-            Etudiant etudiant = FabriqueDonnees.Etudiant(voie: Voie.ReseauxEtSecurite, moyenne: 70, possedePermis: false);
+            Etudiant etudiant = FabriqueDonnees.Etudiant(profil: Profil.ReseauxEtSecurite, moyenne: 70, possedePermis: false);
 
             IReadOnlyList<string> incompatibilites = _verificateur.TrouverIncompatibilites(etudiant, offre);
 

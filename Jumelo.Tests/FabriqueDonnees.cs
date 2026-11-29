@@ -7,7 +7,7 @@ namespace Jumelo.Tests
         /// <summary>Mardi 1er décembre 2026, 9 h : le « maintenant » de tous les tests, avant le début des stages.</summary>
         public static readonly DateTime Moment = new(2026, 12, 1, 9, 0, 0);
 
-        public static Etudiant Etudiant(Voie voie = Voie.DeveloppementApplications, int moyenne = 80,
+        public static Etudiant Etudiant(Profil profil = Profil.DeveloppementApplications, int moyenne = 80,
                                         bool possedePermis = true, bool parleAnglais = true)
         {
             return new Etudiant
@@ -15,14 +15,14 @@ namespace Jumelo.Tests
                 Id = 1,
                 Prenom = "Léa",
                 Nom = "Morin",
-                Voie = voie,
+                Profil = profil,
                 Moyenne = moyenne,
                 PossedePermis = possedePermis,
                 ParleAnglais = parleAnglais
             };
         }
 
-        public static Offre Offre(Voie voieRequise = Voie.DeveloppementApplications, int moyenneMinimale = 70, int nombrePlaces = 2)
+        public static Offre Offre(Profil profilRequis = Profil.DeveloppementApplications, int moyenneMinimale = 70, int nombrePlaces = 2)
         {
             return new Offre
             {
@@ -30,7 +30,7 @@ namespace Jumelo.Tests
                 Entreprise = new Entreprise { Id = 1, Nom = "Logiciels Boréal", Ville = "Québec" },
                 EntrepriseId = 1,
                 Titre = "Développement .NET",
-                VoieRequise = voieRequise,
+                ProfilRequis = profilRequis,
                 MoyenneMinimale = moyenneMinimale,
                 NombrePlaces = nombrePlaces
             };

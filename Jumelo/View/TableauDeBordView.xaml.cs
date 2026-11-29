@@ -24,9 +24,9 @@ namespace Jumelo.View
             int jumeles = etudiants.Count(e => e.Jumelages.Any(j => !j.EstAnnule));
             Total.Text = jumeles + " finissants jumelés sur " + nb + " (" + (nb == 0 ? 0 : jumeles * 100 / nb) + " %)";
 
-            var dev = etudiants.Where(e => e.Voie == Voie.DeveloppementApplications).ToList();
-            var res = etudiants.Where(e => e.Voie == Voie.ReseauxEtSecurite).ToList();
-            ParVoie.Text = "Développement d'applications : " + dev.Count(e => e.Jumelages.Any(j => !j.EstAnnule)) + " / " + dev.Count
+            var dev = etudiants.Where(e => e.Profil == Profil.DeveloppementApplications).ToList();
+            var res = etudiants.Where(e => e.Profil == Profil.ReseauxEtSecurite).ToList();
+            ParProfil.Text = "Développement d'applications : " + dev.Count(e => e.Jumelages.Any(j => !j.EstAnnule)) + " / " + dev.Count
                          + "     Réseaux et sécurité : " + res.Count(e => e.Jumelages.Any(j => !j.EstAnnule)) + " / " + res.Count;
 
             SansStage.ItemsSource = etudiants.Where(e => !e.Jumelages.Any(j => !j.EstAnnule))

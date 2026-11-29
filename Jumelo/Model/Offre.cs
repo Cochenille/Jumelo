@@ -1,6 +1,6 @@
 namespace Jumelo.Model
 {
-    /// <summary>Offre de stage d'une entreprise, pour une voie, avec un nombre de places.</summary>
+    /// <summary>Offre de stage d'une entreprise, pour un profil, avec un nombre de places.</summary>
     public class Offre
     {
         public int Id { get; set; }
@@ -11,7 +11,7 @@ namespace Jumelo.Model
 
         public string Titre { get; set; } = string.Empty;
 
-        public Voie VoieRequise { get; set; }
+        public Profil ProfilRequis { get; set; }
 
         public int MoyenneMinimale { get; set; }
 
@@ -33,7 +33,7 @@ namespace Jumelo.Model
         {
             get
             {
-                var elements = new List<string> { LibellesVoie.Libelle(VoieRequise), $"moyenne de {MoyenneMinimale} % et plus" };
+                var elements = new List<string> { LibellesProfil.Libelle(ProfilRequis), $"moyenne de {MoyenneMinimale} % et plus" };
                 if (PermisRequis)
                 {
                     elements.Add("permis de conduire");

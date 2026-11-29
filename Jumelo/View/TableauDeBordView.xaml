@@ -22,7 +22,7 @@
 
         <TextBlock Grid.ColumnSpan="3" Text="Tableau de bord" Style="{StaticResource Titre}"/>
         <TextBlock x:Name="Total" Grid.Row="1" Grid.ColumnSpan="3" FontSize="16" FontWeight="SemiBold"/>
-        <TextBlock x:Name="ParVoie" Grid.Row="2" Grid.ColumnSpan="3" Margin="0,6,0,0"/>
+        <TextBlock x:Name="ParProfil" Grid.Row="2" Grid.ColumnSpan="3" Margin="0,6,0,0"/>
 
         <DockPanel Grid.Row="3" Grid.Column="0">
             <TextBlock DockPanel.Dock="Top" Text="Finissants sans stage" Style="{StaticResource SousTitre}"/>

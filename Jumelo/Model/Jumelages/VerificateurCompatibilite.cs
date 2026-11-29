@@ -5,9 +5,9 @@ namespace Jumelo.Model.Jumelages
         public IReadOnlyList<string> TrouverIncompatibilites(Etudiant etudiant, Offre offre)
         {
             var incompatibilites = new List<string>();
-            if (etudiant.Voie != offre.VoieRequise)
+            if (etudiant.Profil != offre.ProfilRequis)
             {
-                incompatibilites.Add($"Le stage est réservé à la voie {LibellesVoie.Libelle(offre.VoieRequise)}.");
+                incompatibilites.Add($"Le stage est réservé au profil {LibellesProfil.Libelle(offre.ProfilRequis)}.");
             }
             if (etudiant.Moyenne <= offre.MoyenneMinimale)
             {
