@@ -1,7 +1,7 @@
 # Jumelo
 
 Application de bureau du Service des stages : elle jumelle les finissants en Techniques de l'informatique avec les
-offres de stage des entreprises. WPF, C#, .NET 10, MVVM sans cadriciel, SQLite avec Entity Framework Core, tests xUnit
+offres de stage des entreprises. WPF, C#, .NET 10, MVVM, SQLite avec Entity Framework Core, tests xUnit
 et Moq.
 
 ## Mise en situation
