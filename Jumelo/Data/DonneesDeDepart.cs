@@ -21,18 +21,18 @@ namespace Jumelo.Data
 
         private static Offres AjouterOffres(JumeloDbContext contexte)
         {
-            var boreal = new Entreprise { Nom = "Logiciels Boréal", Ville = "Québec" };
-            var bleuFleuve = new Entreprise { Nom = "Studio Bleu Fleuve", Ville = "Québec" };
-            var capDiamant = new Entreprise { Nom = "Assurances Cap-Diamant", Ville = "Québec" };
-            var montmorency = new Entreprise { Nom = "Infra Montmorency", Ville = "Lévis" };
+            var dumont = new Entreprise { Nom = "Logiciels Dumont", Ville = "Québec" };
+            var caron = new Entreprise { Nom = "Agence Web Caron", Ville = "Québec" };
+            var lapointe = new Entreprise { Nom = "Assurances Lapointe", Ville = "Québec" };
+            var simard = new Entreprise { Nom = "Technologies Simard", Ville = "Lévis" };
             var cegep = new Entreprise { Nom = "Service informatique du cégep", Ville = "Québec" };
 
             var offres = new Offres(
-                DotNet: new Offre { Entreprise = boreal, Titre = "Développement .NET (WPF et API)", ProfilRequis = Developpement, MoyenneMinimale = 75, NombrePlaces = 2 },
-                Web: new Offre { Entreprise = bleuFleuve, Titre = "Développement Web", ProfilRequis = Developpement, MoyenneMinimale = 70, AnglaisRequis = true, NombrePlaces = 1 },
-                Soutien: new Offre { Entreprise = capDiamant, Titre = "Soutien applicatif et automatisation", ProfilRequis = Developpement, MoyenneMinimale = 80, NombrePlaces = 1 },
-                Reseau: new Offre { Entreprise = montmorency, Titre = "Technicien réseau en entreprise", ProfilRequis = Reseaux, MoyenneMinimale = 70, PermisRequis = true, NombrePlaces = 2 },
-                Securite: new Offre { Entreprise = montmorency, Titre = "Sécurité : surveillance et tests", ProfilRequis = Reseaux, MoyenneMinimale = 80, AnglaisRequis = true, NombrePlaces = 1 },
+                DotNet: new Offre { Entreprise = dumont, Titre = "Développement .NET (WPF et API)", ProfilRequis = Developpement, MoyenneMinimale = 75, NombrePlaces = 2 },
+                Web: new Offre { Entreprise = caron, Titre = "Développement Web", ProfilRequis = Developpement, MoyenneMinimale = 70, AnglaisRequis = true, NombrePlaces = 1 },
+                Soutien: new Offre { Entreprise = lapointe, Titre = "Soutien applicatif et automatisation", ProfilRequis = Developpement, MoyenneMinimale = 80, NombrePlaces = 1 },
+                Reseau: new Offre { Entreprise = simard, Titre = "Technicien réseau en entreprise", ProfilRequis = Reseaux, MoyenneMinimale = 70, PermisRequis = true, NombrePlaces = 2 },
+                Securite: new Offre { Entreprise = simard, Titre = "Sécurité : surveillance et tests", ProfilRequis = Reseaux, MoyenneMinimale = 80, AnglaisRequis = true, NombrePlaces = 1 },
                 Parc: new Offre { Entreprise = cegep, Titre = "Soutien technique et parc informatique", ProfilRequis = Reseaux, MoyenneMinimale = 65, NombrePlaces = 2 });
 
             contexte.Offres.AddRange(offres.DotNet, offres.Web, offres.Soutien, offres.Reseau, offres.Securite, offres.Parc);

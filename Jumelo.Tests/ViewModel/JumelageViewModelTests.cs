@@ -54,7 +54,7 @@ namespace Jumelo.Tests.ViewModel
 
             Assert.Empty(_viewModel.EtudiantsSansStage);
             Assert.Single(_viewModel.Offres);
-            Assert.Equal("Léa Morin fera son stage chez Logiciels Boréal (Développement .NET).", _viewModel.MessageConfirmation);
+            Assert.Equal("Léa Morin fera son stage chez Logiciels Dumont (Développement .NET).", _viewModel.MessageConfirmation);
         }
 
         [Fact]

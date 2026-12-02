@@ -45,7 +45,7 @@ namespace Jumelo.Tests.Integration
 
             Assert.Equal(6, offres.Count);
             Offre web = offres.Single(offre => offre.Titre == "Développement Web");
-            Assert.Equal("Studio Bleu Fleuve", web.Entreprise.Nom);
+            Assert.Equal("Agence Web Caron", web.Entreprise.Nom);
             Assert.True(web.EstComblee);
             Offre reseau = offres.Single(offre => offre.Titre == "Technicien réseau en entreprise");
             Assert.Equal(2, reseau.PlacesRestantes);

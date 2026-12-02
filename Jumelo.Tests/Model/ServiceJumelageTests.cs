@@ -59,7 +59,7 @@ namespace Jumelo.Tests.Model
 
             ResultatOperation resultat = _service.Jumeler(_etudiant, _offre);
 
-            AssertRefus(resultat, "Le stage « Développement .NET » chez Logiciels Boréal est comblé.");
+            AssertRefus(resultat, "Le stage « Développement .NET » chez Logiciels Dumont est comblé.");
         }
 
         [Fact]

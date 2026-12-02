@@ -27,7 +27,7 @@ namespace Jumelo.Tests
             return new Offre
             {
                 Id = 1,
-                Entreprise = new Entreprise { Id = 1, Nom = "Logiciels Boréal", Ville = "Québec" },
+                Entreprise = new Entreprise { Id = 1, Nom = "Logiciels Dumont", Ville = "Québec" },
                 EntrepriseId = 1,
                 Titre = "Développement .NET",
                 ProfilRequis = profilRequis,
